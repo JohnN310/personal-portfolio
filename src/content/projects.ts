@@ -1,7 +1,22 @@
 import type { Project } from "./types";
 export const projects: Project[] = [
   {
-    slug: "remeli", number: "01", title: "Remeli", category: "PRODUCT",
+    slug: "captionalign", number: "01", title: "CaptionAlign.com", category: "PRODUCT",
+    headline: "CaptionAlign.com",
+    summary: "Turn speech into short, precisely timed captions. Edit and export without uploading your clip.",
+    role: "Creator & developer", website: "https://captionalign.com/",
+    problem: "A caption that lingers through a pause can spoil the rhythm of a short video. Fixing each line by hand takes time.",
+    built: "I built and launched a browser studio for English audio and video. It transcribes speech or follows a pasted script, then lets creators edit captions directly on the preview.",
+    challenge: "Changing the phrase length should keep each word in sync. The editor uses word timing to group captions, highlight the active word, and render the final video on the creator’s device.",
+    outcome: "CaptionAlign.com drew 150+ unique visitors in its first 48 hours.",
+    metrics: [
+      { value: "150+", label: "unique visitors", qualifier: "First 48 hours" },
+      { value: "2", label: "export formats", qualifier: "MP4 video · SRT subtitles" },
+    ],
+    technologies: ["Whisper Base", "Web Workers", "WebAssembly", "WebCodecs"],
+  },
+  {
+    slug: "remeli", number: "02", title: "Remeli", category: "PRODUCT",
     headline: "Good food.\nA second chance.",
     summary: "A food-waste marketplace. Connected mobile apps for buyers and sellers.",
     role: "Co-founder", dates: "February – September 2026",
@@ -13,7 +28,7 @@ export const projects: Project[] = [
     technologies: ["React Native", "TypeScript", "Firebase", "Zustand"],
   },
   {
-    slug: "agentic-migration", number: "02", title: "Agentic AI", category: "AI ENGINEERING",
+    slug: "agentic-migration", number: "03", title: "Agentic AI", category: "AI ENGINEERING",
     headline: "Code.\nReinvented.",
     summary: "Six agents for legacy code migration. 75% less migration time across 10 projects.",
     role: "Software Engineer Intern", dates: "May – July 2025",
@@ -25,7 +40,7 @@ export const projects: Project[] = [
     technologies: ["Python", "LLMs", "MCP", "Agent2Agent"],
   },
   {
-    slug: "fraud-detection", number: "03", title: "Signal", category: "MACHINE LEARNING",
+    slug: "fraud-detection", number: "04", title: "Signal", category: "MACHINE LEARNING",
     headline: "Less noise.\nMore signal.",
     summary: "Personalized fraud detection with a 200-tree Random Forest.",
     role: "Lead Developer", dates: "January – May 2025",
@@ -37,7 +52,7 @@ export const projects: Project[] = [
     technologies: ["Python", "Random Forest", "Feature engineering"],
   },
   {
-    slug: "malware-research", number: "04", title: "Defense", category: "AI RESEARCH",
+    slug: "malware-research", number: "05", title: "Defense", category: "AI RESEARCH",
     headline: "From URLs.\nTo signals.",
     summary: "Comparing URL features and learned sequences for malicious URL classification.",
     role: "Undergraduate AI Researcher", dates: "October 2022 – December 2023",
@@ -49,7 +64,7 @@ export const projects: Project[] = [
     technologies: ["Python", "Random Forest", "LSTM", "CNN"],
   },
   {
-    slug: "cox-automotive", number: "05", title: "Cox Automotive", category: "SOFTWARE ENGINEERING",
+    slug: "cox-automotive", number: "06", title: "Cox Automotive", category: "SOFTWARE ENGINEERING",
     headline: "Vehicle workflows.\nLess waiting.",
     summary: "Inspections, vehicle retrieval, and faster notes for One Recon.",
     role: "Software Engineer Intern", dates: "May – August 2026",
@@ -61,7 +76,7 @@ export const projects: Project[] = [
     technologies: ["Dart", "Flutter", "Python", "OpenSearch", "AWS"],
   },
   {
-    slug: "norfolk-southern", number: "06", title: "Norfolk Southern", category: "AUDIT AUTOMATION",
+    slug: "norfolk-southern", number: "07", title: "Norfolk Southern", category: "AUDIT AUTOMATION",
     headline: "Find the file.\nStart the review.",
     summary: "A Python retrieval tool that helps auditors get to the evidence faster.",
     role: "IT Internal Audit Intern", dates: "May – August 2024",

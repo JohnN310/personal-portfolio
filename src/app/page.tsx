@@ -10,6 +10,34 @@ import { LeadershipSection } from "@/components/leadership/LeadershipSection";
 import { AboutSection } from "@/components/about/AboutSection";
 import { ContactSection } from "@/components/contact/ContactSection";
 import { projects } from "@/content/projects";
-export default function Page() { return <main id="main"><Hero/><section id="work" className="work-section section-space" aria-label="Selected projects"><Container><ProjectFeature project={projects[0]}><RemeliDiagram/></ProjectFeature><ProjectFeature project={projects[1]} reverse><AgentPipeline compact/></ProjectFeature><ProjectFeature project={projects.find(p => p.slug === "cox-automotive")!}><CoxWalkthrough/></ProjectFeature><ProjectFeature project={projects.find(p => p.slug === "norfolk-southern")!} reverse><AuditWalkthrough/></ProjectFeature></Container></section><ResearchSection/><ExperienceTimeline/><LeadershipSection/><AboutSection/><ContactSection/></main>; }
+import { CaptionStudio } from "@/components/demos/CaptionStudio";
 
+const previews = {
+  captionalign: <CaptionStudio />,
+  remeli: <RemeliDiagram />,
+  "agentic-migration": <AgentPipeline compact />,
+  "cox-automotive": <CoxWalkthrough />,
+  "norfolk-southern": <AuditWalkthrough />,
+};
 
+export default function Page() {
+  return (
+    <main id="main">
+      <Hero />
+      <section id="work" className="work-section section-space" aria-label="Selected projects">
+        <Container>
+          {projects.filter(p => p.slug in previews).map((project, index) => (
+            <ProjectFeature key={project.slug} project={project} reverse={index % 2 === 1}>
+              {previews[project.slug as keyof typeof previews]}
+            </ProjectFeature>
+          ))}
+        </Container>
+      </section>
+      <ResearchSection />
+      <ExperienceTimeline />
+      <LeadershipSection />
+      <AboutSection />
+      <ContactSection />
+    </main>
+  );
+}

@@ -225,7 +225,7 @@
 .kpi span {
   font-size: 10px;
   color: #8fa5c2;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 .bottom {
