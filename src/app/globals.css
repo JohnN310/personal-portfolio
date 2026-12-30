@@ -281,6 +281,7 @@ body { font-size:16px; line-height:1.6; }
 .hero-actions { margin-top:30px; gap:28px; }
 .action { font-size:var(--type-label); min-height:46px; }
 .action-primary { border-radius:999px; padding-inline:24px; }
+.hero-actions .action-primary { gap:8px; }
 .action-primary:hover { box-shadow:none; background:#dbe8ff; color:#000; }
 .field-note { position:absolute; right:0; top:44%; font-size:9px; letter-spacing:.11em; color:var(--muted); line-height:2.5; }
 .field-note>span { font-size:12px; letter-spacing:0; color:#d2d7df; }
