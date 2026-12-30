@@ -30,7 +30,7 @@
 }
 
 .treesBadge {
-  font-size: 10px;
+  font-size: .75rem;
   font-weight: 500;
   padding: 2px 7px;
   border-radius: 4px;
@@ -41,7 +41,7 @@
 }
 
 .topMeta {
-  font-size: 11px;
+  font-size: var(--type-caption);
   color: #8da4c4;
 }
 
@@ -54,7 +54,7 @@
 .tabs button {
   min-height: 40px;
   padding: 8px 6px;
-  font-size: 11px;
+  font-size: var(--type-caption);
   font-weight: 500;
   border: 1px solid #324660;
   border-radius: 7px;
@@ -84,7 +84,7 @@
 }
 
 .metricInsight {
-  font-size: 11px;
+  font-size: var(--type-caption);
   line-height: 1.5;
   color: #9ab4d6;
   margin: 0;
@@ -132,7 +132,7 @@
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  font-size: 12px;
+  font-size: var(--type-label);
 }
 
 .caseTitleGroup {
@@ -147,12 +147,12 @@
 }
 
 .caseTag {
-  font-size: 10px;
+  font-size: .75rem;
   color: #7d96b8;
 }
 
 .bestBadge {
-  font-size: 9px;
+  font-size: .75rem;
   font-weight: 600;
   padding: 1px 5px;
   border-radius: 3px;
@@ -223,7 +223,7 @@
 }
 
 .kpi span {
-  font-size: 10px;
+  font-size: .75rem;
   color: #8fa5c2;
   overflow-wrap: anywhere;
 }
@@ -233,7 +233,7 @@
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  font-size: 10px;
+  font-size: .75rem;
   color: #7b94b5;
   line-height: 1.5;
 }
@@ -246,13 +246,13 @@
 /* Full Case Study View */
 .note {
   color: #9cb1cb;
-  font-size: 12px;
+  font-size: var(--type-label);
   line-height: 1.65;
   margin: 12px 0 0;
 }
 
 .source {
-  font-size: 12px;
+  font-size: var(--type-label);
   margin-top: 18px;
   border-top: 1px solid #27384e;
   padding-top: 12px;
@@ -274,7 +274,7 @@
 
 .source table {
   width: 100%;
-  font-size: 11px;
+  font-size: var(--type-caption);
   border-collapse: collapse;
   margin-top: 14px;
 }
@@ -303,13 +303,16 @@
     padding: 16px;
   }
   .tabs button {
-    font-size: 10px;
+    font-size: .75rem;
     padding: 6px 3px;
   }
   .caseTag {
     display: none;
   }
   .kpi strong {
-    font-size: 12px;
+    font-size: var(--type-label);
   }
 }
+
+.demo { container-type:inline-size; }
+@container (max-width:360px) { .caseTag { display:none; } .kpiRow { grid-template-columns:1fr; } .kpi { flex-direction:row; align-items:center; gap:8px; } .source { overflow-x:auto; } }
