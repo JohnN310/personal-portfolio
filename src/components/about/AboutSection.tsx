@@ -15,7 +15,7 @@ export function AboutSection() {
       </div>
       <div className="about-copy">
         <SectionIntro eyebrow="4" title="About"/>
-        <p>I’m John — engineer, AI researcher, and co-founder of Remeli.</p>
+        <p>I’m John. I have experience in AI and software engineering, from building prototypes to shipping products.</p>
         <div className="education"><span className="education-mark" aria-hidden="true">GT</span><div><strong>Georgia Institute of Technology</strong><span>MS Computer Science</span><span>BS Computer Science</span></div></div>
       </div>
     </Container>

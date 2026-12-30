@@ -7,7 +7,7 @@ const manrope = localFont({ src: "../../public/fonts/manrope-latin.woff2", varia
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL || "http://localhost:3000"),
   title: { default: "John Nguyen — Software, AI & Useful Products", template: "%s · John Nguyen" },
-  description: "John Nguyen is a software builder, AI researcher, and Remeli co-founder. Explore products, agentic AI, and research built with curiosity and care.",
+  description: "Explore John Nguyen’s work in AI and software engineering, from research prototypes to shipped products.",
   robots: { index: Boolean(process.env.SITE_URL), follow: Boolean(process.env.SITE_URL) },
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
