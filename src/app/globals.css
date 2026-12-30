@@ -235,6 +235,9 @@ h1,h2,h3 { text-wrap:balance; }
 .case-header h1 { max-width:850px; font-size:clamp(2.8rem,5vw,5rem); font-weight:550; letter-spacing:-.06em; line-height:1.1; margin:20px 0 24px; }
 .case-summary { font-size:14px; line-height:1.75; color:var(--muted); max-width:650px; }
 .case-meta { display:flex; gap:32px; font-size:13px; color:var(--muted); margin-top:30px; }
+.case-meta:has(.case-website) { flex-flow:row wrap; align-items:baseline; gap:10px clamp(16px,3vw,32px); }
+.case-website { color:var(--ink); font-weight:650; text-underline-offset:4px; }
+.case-website:hover,.case-website:focus-visible { color:var(--accent); text-decoration:underline; }
 .case-body { display:grid; grid-template-columns:6fr 5fr; gap:90px; padding:65px 0; }
 .story-section { margin-bottom:44px; }
 .story-section>.eyebrow { color:var(--accent); }

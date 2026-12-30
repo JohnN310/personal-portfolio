@@ -4,7 +4,7 @@ export const projects: Project[] = [
     slug: "captionalign", number: "01", title: "CaptionAlign.com", category: "PRODUCT",
     headline: "CaptionAlign.com",
     summary: "Turn speech into short, precisely timed captions. Edit and export without uploading your clip.",
-    role: "Creator & developer", website: "https://captionalign.com/",
+    role: "Creator & developer", dates: "December 2026 – Present", website: "https://captionalign.com/",
     problem: "A caption that lingers through a pause can spoil the rhythm of a short video. Fixing each line by hand takes time.",
     built: "I built and launched a browser studio for English audio and video. It transcribes speech or follows a pasted script, then lets creators edit captions directly on the preview.",
     challenge: "Changing the phrase length should keep each word in sync. The editor uses word timing to group captions, highlight the active word, and render the final video on the creator’s device.",
