@@ -13,7 +13,7 @@ export const projects: Project[] = [
       { value: "150+", label: "unique visitors", qualifier: "First 48 hours" },
       { value: "2", label: "export formats", qualifier: "MP4 video · SRT subtitles" },
     ],
-    technologies: ["Whisper Base", "Web Workers", "WebAssembly", "WebCodecs"],
+    technologies: ["React", "Vite", "Whisper", "Cloudflare"],
   },
   {
     slug: "remeli", number: "02", title: "Remeli", category: "PRODUCT",
