@@ -92,7 +92,7 @@ h1,h2,h3 { text-wrap:balance; }
 .metric span { font-size:var(--type-label); font-weight:600; margin-top:4px; }
 .metric small { font-size:var(--type-caption); color:var(--muted); margin-top:4px; }
 .tech-list { display:flex; flex-wrap:wrap; padding:0; gap:8px 16px; list-style:none; margin:0; }
-.tech-list li { font-size:var(--type-label); color:var(--muted); }
+.tech-list li { font-size:var(--type-label); color:#79b0ff; }
 .project-copy>.action { margin-top:24px; }
 .project-reverse .project-copy { order:2; }
 .project-reverse .project-visual { order:1; }
